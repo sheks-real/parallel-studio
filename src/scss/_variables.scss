@@ -1,0 +1,29 @@
+//parallel studio brand variables
+
+//our color
+
+$charcoal-black: #0d0d0d;
+$deep-graphite: #1c1c1e;
+$warm-gold: #c9a96e;
+$off-white: #f5f2ee;
+$pure-white: #ffffff;
+
+// we map our color to bootstrap default colors
+
+$primary: $warm-gold;
+$body-bg: $charcoal-black;
+$dark: $deep-graphite;
+$body-color: $off-white;
+$link-color: $pure-white;
+$link-hover-color: $warm-gold;
+
+// we map our google fonts
+
+$font-family-base: "DM Sans", sans-serif;
+$headings-font-family: "Cormorant Garamond", serif;
+$headings-font-weight: 400;
+$headings-color: $pure-white;
+
+//we map our 24px gutter that we created in figma 16px * 1.5 = 24px
+
+$grid-gutter-width: 1.5rem;
